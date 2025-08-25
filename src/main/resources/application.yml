@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: splitwise-backend
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/splitwise
+      database: splitwise
+
+server:
+  port: 9191
